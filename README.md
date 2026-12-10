@@ -7,7 +7,7 @@ This is an implementation of snowflakeId algorithm in C# programming language, t
 Hussien.SnowflakeId is a library that can help you to generate a unique Id, specifically for those who are working in a Distributed Systems.
 The current version of this library is 3.4.0, and it supports net6.0, net7.0, net8.0, net9.0, net10.0 and net11.0.
 
-To strat using Hussien.SnowflakeId library you can install it by using Nugget Mackage Manger or by installing it from the command line  via `dotnet cli` by running the following command:
+To strat using Hussien.SnowflakeId library you can install it by using Nugget Package Manager or by installing it from the command line  via `dotnet cli` by running the following command:
 ```
 dotnet add package Hussien.SnowflakeId --version 3.4.0
 ```
